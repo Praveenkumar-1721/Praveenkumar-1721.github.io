@@ -740,3 +740,116 @@ footer p {
     color: #38bdf8;
     transform: scale(1.15);
 }
+
+/* =========================
+   MOBILE RESPONSIVE FIX
+========================= */
+
+@media (max-width: 480px) {
+
+    /* Overall sections */
+    .section {
+        padding: 50px 5%;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .section-heading p {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Navbar */
+    .navbar {
+        padding: 12px 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 10px 14px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    /* Home */
+    .home {
+        padding: 150px 5% 50px;
+        gap: 30px;
+    }
+
+    .home h1 {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .home-description {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .profile-circle {
+        width: 170px;
+        height: 170px;
+    }
+
+    .home-buttons {
+        gap: 12px;
+    }
+
+    .btn {
+        padding: 11px 18px;
+        font-size: 12px;
+    }
+
+    /* Projects - IMPORTANT FIX */
+    .project-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 25px 20px;
+    }
+
+    .project-card h3 {
+        font-size: 19px;
+    }
+
+    /* Other cards */
+    .skills-container,
+    .education-container,
+    .certificate-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .skill-card,
+    .education-card,
+    .certificate-card {
+        padding: 25px 20px;
+    }
+
+    .about-content,
+    .contact-content {
+        padding: 22px 18px;
+    }
+
+    .internship-card {
+        padding: 25px 20px;
+    }
+
+}
