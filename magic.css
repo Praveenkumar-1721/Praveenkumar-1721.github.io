@@ -277,7 +277,17 @@ header {
     font-size: 38px;
     font-weight: 700;
 }
+.section-heading h2 i {
+    color: #38bdf8;
+    font-size: 28px;
+    margin-right: 10px;
+    transition: 0.3s ease;
+}
 
+.section-heading h2 i:hover {
+    color: #a78bfa;
+    transform: scale(1.15);
+}
 /* =========================
    ABOUT SECTION
 ========================= */
