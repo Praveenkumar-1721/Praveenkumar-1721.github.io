@@ -668,10 +668,14 @@ footer p {
     }
 
     .home {
-        flex-direction: column-reverse;
-        text-align: center;
-        padding-top: 180px;
-    }
+    flex-direction: column-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    min-height: auto;
+    padding: 150px 5% 50px;
+    gap: 35px;
+}
 
     .home-buttons,
     .social-links {
